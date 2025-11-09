@@ -1,0 +1,30 @@
+package jinan;
+import java.util.Scanner;
+import java.lang.*;
+public class labtwo {
+	public static void main(String [] args) {
+		for (int i=1; i<1000; i++) {
+			if (isPerfectNumber(i)) {
+				System.out.println(i);
+			}
+			else continue;
+		}
+	
+		}
+	public static boolean isPerfectNumber( int number) {
+		if (number ==1) return false;
+	
+		int sumOfDiv=1;
+		   for (int i=2; i<number; i++) {
+			   if (number%i==0) {
+				   sumOfDiv+=i;
+			   }
+		   }
+		   if (sumOfDiv==number ) {
+			   return true;
+		   }
+		   else return false;
+		}
+		
+	}
+	
